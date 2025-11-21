@@ -2,6 +2,6 @@
   "parent": "item/generated",
   "textures":
   {
-    "layer0": "glimbo_goblin:item/greenium"
+    "layer0": "glimbo_goblin:item/greenium" //TESTIN UT SHIII
   }
 }
